@@ -1,7 +1,6 @@
 import pandas as pd
 import numpy as np
  
-# ── Load ──────────────────────────────────────────────
 df = pd.read_csv('../data/flipkart_sales.csv')
 
 # ── Fix dates ─────────────────────────────────────────
